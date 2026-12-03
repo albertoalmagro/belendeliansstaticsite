@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La perspectiva — El Belén de Lians</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="El Belén de Lians — inicio">
+      <img src="img/imagen_32x32.png">
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="donde-esta.html">Dónde está</a></li>
+      <li><a href="que-es.html">Qué es</a></li>
+      <li><a href="escenas/index.html">Escenas</a></li>
+      <li><a href="detalles.html">Detalles</a></li>
+      <li><a href="perspectiva.html" aria-current="page">La perspectiva</a></li>
+      <li><a href="guia-audiovisual.html">Guía Audiovisual</a></li>
+      <li><a href="https://belen.santaeulaliadelians.com/" class="nav-cta" target="_blank" rel="noopener">Reservas</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="section">
+  <div class="container">
+    <h1>La perspectiva</h1>
+    <div class="overview-media">
+      <div class="persp-figure panel-media">
+        <img src="img/perspectiva.jpg" alt="La Gran Vía del belén, mostrando la fuga de perspectiva hacia el fondo de la aldea." width="1437" height="951">
+        <svg viewBox="0 0 1437 951" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0L10 5L0 10z" fill="#c81e2b"/>
+            </marker>
+          </defs>
+          <line x1="330" y1="900" x2="640" y2="330" stroke="#c81e2b" stroke-width="5" marker-end="url(#arrow)"/>
+          <line x1="760" y1="880" x2="660" y2="310" stroke="#c81e2b" stroke-width="5" marker-end="url(#arrow)"/>
+        </svg>
+      </div>
+
+      <div class="stack">
+        <p>La perspectiva es una de las claves en la Experiencia de Lians. Desde cualquier lugar donde nos coloquemos, observaremos que existe un escalado de figuras entre nuestra posición y la línea más alejada.</p>
+        <p>Hay ubicaciones en donde estas fugas se dan de una forma más evidente. Por ejemplo, si nos colocamos delante del Callejón Grande o Gran Vía, comprobaremos cómo la calle se proyecta hasta la salida de la ciudad, en una perspectiva denominada lineal, con un solo punto de fuga en el horizonte.</p>
+        <p>Los personajes se acomodan a esta perspectiva, adecuándose al tamaño correspondiente, mediante un cálculo numérico. Si tenemos una figura pequeña que hay que colocar al fondo y otra grande que va ubicada al frente, sus posiciones relativas se calculan de la siguiente fórmula:</p>
+        <p style="text-align:center; font-family:var(--font-display);">Tamaño de la talla pequeña × Total del Plano (A) = <strong>Y</strong><br>
+        <strong>Y</strong> / Tamaño de la talla grande = <strong>Z</strong><br>
+        Total del Plano (A) − <strong>Z</strong> = Distancia a la que hay que colocar las dos figuras</p>
+        <p>La fórmula es una propuesta de Manuel Ortega Rodríguez en su libro <em>El arte del belén</em>.</p>
+        <p>De la misma forma, desde este mismo punto podemos comprobar la fuga de toda la instalación hacia La Montaña, muy especialmente en el escalado de los edificios hasta alcanzar las últimas miniaturas en la parte alta final.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>Iglesia Nueva de Santa Cruz de Lians · Oleiros, A Coruña</span>
+    <span><a href="index.html">Volver al inicio</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
